@@ -543,7 +543,7 @@
 		)
 		(uuid "27e15a6e-e876-4c14-9e00-f5d6f52a91f9")
 	)
-	(text "Resistor (R) = 50 ohms :\nBattery Vmax: 135V\nTarget Time (Tmax): 0.25 s\nPrecharge Level: 95%\nSystem Capacitance (C): 1420µF\n\nFuse = 5A :\nPeak Inrush Current: 2.7A\n3A fuse too close to 2.7A peak"
+	(text "Chosen Resistor Value = 50 ohms :\nBattery Vmax: 135V\nTarget Time (Tmax): 0.25 s\nPrecharge Level: 95%\nSystem Capacitance (C): 1420µF\n\nFuse = 5A :\nPeak Inrush Current: 2.7A\n3A fuse too close to 2.7A peak"
 		(exclude_from_sim no)
 		(at 72.136 63.246 0)
 		(effects
@@ -2423,7 +2423,7 @@
 				)
 			)
 		)
-		(property "Value" "50"
+		(property "Value" "150"
 			(at 100.33 29.972 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2515,7 +2515,7 @@
 				(justify bottom)
 			)
 		)
-		(property "P/N" "PWR263S-35-3300F"
+		(property "P/N" "PWR263S-35-1500J"
 			(at 100.33 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -2559,7 +2559,7 @@
 				)
 			)
 		)
-		(property "Mouser P/N" "652-PWR263S353300F"
+		(property "Mouser P/N" "652-PWR263S-35-1500J"
 			(at 100.33 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -3135,7 +3135,7 @@
 				)
 			)
 		)
-		(property "Value" "50"
+		(property "Value" "150"
 			(at 100.33 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3227,7 +3227,7 @@
 				(justify bottom)
 			)
 		)
-		(property "P/N" "PWR263S-35-3300F"
+		(property "P/N" "PWR263S-35-1500J"
 			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3271,7 +3271,7 @@
 				)
 			)
 		)
-		(property "Mouser P/N" "652-PWR263S353300F"
+		(property "Mouser P/N" "652-PWR263S-35-1500J"
 			(at 100.33 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3326,7 +3326,7 @@
 				)
 			)
 		)
-		(property "Value" "50"
+		(property "Value" "150"
 			(at 100.076 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3418,7 +3418,7 @@
 				(justify bottom)
 			)
 		)
-		(property "P/N" "PWR263S-35-3300F"
+		(property "P/N" "PWR263S-35-1500J"
 			(at 100.33 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3462,7 +3462,7 @@
 				)
 			)
 		)
-		(property "Mouser P/N" "652-PWR263S353300F"
+		(property "Mouser P/N" "652-PWR263S-35-1500J"
 			(at 100.33 38.1 0)
 			(hide yes)
 			(show_name no)
