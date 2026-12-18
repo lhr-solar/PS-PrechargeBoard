@@ -12168,7 +12168,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Fused_Relay.kicad_sch"
+		(property "Sheetfile" "MotorFused_Relay.kicad_sch"
 			(at 33.02 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12283,7 +12283,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Fused_Relay.kicad_sch"
+		(property "Sheetfile" "HVFused_Relay.kicad_sch"
 			(at 33.02 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
